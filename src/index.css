@@ -1,0 +1,365 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+:root {
+  --bg: #F8F7F4;
+  --bg-elevated: #FFFFFF;
+  --bg-subtle: #EFECE6;
+  --ink: #15202B;
+  --ink-secondary: #4A5568;
+  --ink-muted: #5C6B7A;
+  --accent: #235347;
+  --accent-hover: #1A3F36;
+  --accent-soft: rgba(35, 83, 71, 0.09);
+  --gold: #8A6A34;
+  --gold-raw: #A8844A;
+  --gold-soft: rgba(168, 132, 74, 0.12);
+  --border: #E5E0D8;
+  --border-strong: #D4CEC4;
+  --shadow-sm: 0 1px 2px rgba(21, 32, 43, 0.04);
+  --shadow-md: 0 10px 30px -12px rgba(21, 32, 43, 0.09);
+  --shadow-lg: 0 20px 48px -16px rgba(21, 32, 43, 0.14);
+  --nav-bg: rgba(248, 247, 244, 0.95);
+  --accent-contrast: #FFFFFF;
+  --danger: #B42318;
+  --danger-soft: rgba(180, 35, 24, 0.10);
+  --success: #18794E;
+  --success-soft: rgba(24, 121, 78, 0.11);
+  --warning: #9A5B13;
+  --warning-soft: rgba(154, 91, 19, 0.12);
+}
+
+html.dark {
+  --bg: #0E1318;
+  --bg-elevated: #151C24;
+  --bg-subtle: #1B242E;
+  --ink: #F2F0EC;
+  --ink-secondary: #B7C0CA;
+  --ink-muted: #8E9DAA;
+  --accent: #4DA68C;
+  --accent-hover: #62BA9F;
+  --accent-soft: rgba(77, 166, 140, 0.14);
+  --gold: #D4B47C;
+  --gold-raw: #D4B47C;
+  --gold-soft: rgba(212, 180, 124, 0.14);
+  --border: #25303D;
+  --border-strong: #324052;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 12px 32px -12px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 24px 56px -16px rgba(0, 0, 0, 0.62);
+  --nav-bg: rgba(14, 19, 24, 0.95);
+  --accent-contrast: #0A1412;
+  --danger: #F97066;
+  --danger-soft: rgba(249, 112, 102, 0.14);
+  --success: #4CC38A;
+  --success-soft: rgba(76, 195, 138, 0.14);
+  --warning: #F0B45A;
+  --warning-soft: rgba(240, 180, 90, 0.14);
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg);
+  color: var(--ink);
+  transition: background-color 220ms ease, color 220ms ease;
+  overflow-x: clip;
+  overscroll-behavior-y: none;
+}
+
+::selection {
+  background-color: var(--accent-soft);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+input,
+textarea {
+  caret-color: var(--accent);
+}
+
+a {
+  text-underline-offset: 0.22em;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+.font-serif-display {
+  font-family: var(--font-serif-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Sticky nav backdrop */
+.nav-blur {
+  background-color: var(--nav-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+
+/* Top reading progress bar */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 100%;
+  transform-origin: left center;
+  background-color: var(--accent);
+  z-index: 60;
+  pointer-events: none;
+}
+
+/* Subtle editorial hero ambient tint */
+.hero-surface {
+  background-image: radial-gradient(
+    ellipse 72% 55% at 12% 0%,
+    var(--accent-soft),
+    transparent 70%
+  );
+}
+
+/* Primary & Secondary Buttons */
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--accent-contrast);
+  border: 1px solid transparent;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 150ms var(--ease-out), background-color 150ms ease, box-shadow 150ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-primary:hover {
+    background-color: var(--accent-hover);
+    box-shadow: var(--shadow-sm);
+  }
+}
+
+.btn-primary:active {
+  transform: scale(0.97);
+}
+
+.btn-secondary {
+  background-color: var(--bg-elevated);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 150ms var(--ease-out), background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-secondary:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+}
+
+.btn-secondary:active {
+  transform: scale(0.97);
+}
+
+/* Surface cards — hover lift gated to fine pointers */
+.surface-card {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: transform 280ms var(--ease-out), box-shadow 280ms var(--ease-out), border-color 220ms ease;
+}
+
+html.dark .surface-card {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), var(--shadow-sm);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .surface-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
+  }
+
+  .surface-card-static:hover {
+    transform: none;
+    box-shadow: var(--shadow-sm);
+    border-color: var(--border);
+  }
+}
+
+/* Optical outline on real screenshots so light/dark images never bleed */
+.shot-frame img {
+  outline: 1px solid rgba(21, 32, 43, 0.08);
+  outline-offset: -1px;
+}
+
+html.dark .shot-frame img {
+  outline-color: rgba(255, 255, 255, 0.09);
+}
+
+/* Filter tab pills */
+.filter-tab {
+  background-color: var(--bg-elevated);
+  color: var(--ink-secondary);
+  border: 1px solid var(--border);
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .filter-tab:hover:not([aria-pressed="true"]) {
+    border-color: var(--border-strong);
+    color: var(--ink);
+  }
+}
+
+.filter-tab[aria-pressed="true"] {
+  background-color: var(--accent);
+  color: var(--accent-contrast);
+  border-color: var(--accent);
+}
+
+/* Nav link underline */
+.nav-link {
+  color: var(--ink-secondary);
+  transition: color 140ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .nav-link:hover {
+    color: var(--ink);
+  }
+}
+
+/* Calm breathing dot for live role status in Hero */
+@keyframes calmPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 45%, transparent);
+    opacity: 1;
+  }
+  50% {
+    box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 0%, transparent);
+    opacity: 0.78;
+  }
+}
+
+.status-dot {
+  animation: calmPulse 2.8s ease-in-out infinite;
+}
+
+/* Scroll reveal: visible by default when JS/motion isn't active */
+html.motion-ready [data-reveal] {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 480ms var(--ease-out), transform 480ms var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+html.motion-ready [data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Modal & Backdrop entrance */
+@keyframes modalFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes modalPanel {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes toastEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-backdrop {
+  animation: modalFade 180ms var(--ease-out);
+}
+
+.modal-panel {
+  animation: modalPanel 220ms var(--ease-out);
+  overscroll-behavior: contain;
+}
+
+.toast-enter {
+  animation: toastEnter 240ms var(--ease-out);
+}
+
+/* Honor reduced motion cleanly (keep subtle opacity/color state cues) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .status-dot {
+    animation: none;
+  }
+
+  html.motion-ready [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: opacity 150ms ease;
+  }
+
+  .surface-card,
+  .btn-primary,
+  .btn-secondary,
+  .modal-panel,
+  .toast-enter {
+    transform: none !important;
+    animation: modalFade 150ms ease !important;
+    transition: opacity 150ms ease, background-color 150ms ease, border-color 150ms ease !important;
+  }
+}
+
+/* Section anchor spacing beneath sticky header */
+section[id] {
+  scroll-margin-top: 4.5rem;
+}

@@ -1,0 +1,530 @@
+{
+  "profile": {
+    "name": "Mosaad Magdy",
+    "initials": "MM",
+    "shortRole": "Project Lead",
+    "title": "Project Lead | Data Operations & Full-Stack Systems Builder",
+    "company": "Micro Engineering Tech Inc.",
+    "location": "Cairo / Al Qalyubiyah, Egypt",
+    "phone": "+201211331239",
+    "email": "mosadmagdy0124@gmail.com",
+    "portfolioUrl": "https://mosad09.github.io/Mosaad-Magdy/",
+    "linkedin": "https://www.linkedin.com/in/mosaad-magdy/",
+    "github": "https://github.com/Mosad09",
+    "languages": "Arabic (Native), English (Fluent)",
+    "militaryStatus": "Postponed (Student Deferment)",
+    "statusText": "Project Lead · Micro Engineering Tech Inc. · Cairo, Egypt",
+    "headline": "Leading multi-shift data operations and building the software behind quality.",
+    "summary": "Project Lead with 3.5+ years of progressive leadership across multi-shift AI data operations, quality assurance governance, and client delivery. Earned five promotions from 3D/LiDAR annotator to Project Lead, directing Shift and Floor Supervisors, QC Specialists, and annotators across 24/7 operations. Builds production full-stack software — multi-tenant SaaS CRMs, Dual-PWA e-commerce systems, and Supabase/Apps Script internal ops platforms — with PostgreSQL RLS, encryption at rest, and strict security hardening.",
+    "heroBio": "I’m Mosaad Magdy, a Project Lead running multi-shift AI data operations, QA governance, and client delivery. Outside operations management, I build production SaaS, Dual-PWA e-commerce, and internal QC/LiDAR analytics systems.",
+    "cvFileName": "Mosaad_Magdy_CV.pdf"
+  },
+  "kpis": [
+    {
+      "value": "3.5+",
+      "label": "Years Experience",
+      "detail": "Progressive data ops, QA & workforce leadership"
+    },
+    {
+      "value": "5",
+      "label": "Career Promotions",
+      "detail": "From 3D/LiDAR Annotator to Project Lead"
+    },
+    {
+      "value": "5",
+      "label": "Production Projects",
+      "detail": "3 public SaaS/e-commerce apps & 2 enterprise ops tools"
+    },
+    {
+      "value": "24/7",
+      "label": "Multi-Shift Scope",
+      "detail": "M / N / ON shifts, SLA governance & client reporting"
+    }
+  ],
+  "aboutPillars": [
+    {
+      "icon": "compass",
+      "tone": "accent",
+      "title": "End-to-End Delivery",
+      "description": "Direct Shift Supervisors, Floor Supervisors, QC Specialists, and annotators while serving as primary client liaison for reporting, escalations, and pilot rollouts."
+    },
+    {
+      "icon": "bar-chart",
+      "tone": "gold",
+      "title": "KPI & Quality Analytics",
+      "description": "Govern Seconds Per Label (SPL), throughput, quality accuracy, and attendance using Root Cause Analysis (RCA) and targeted corrective coaching plans."
+    },
+    {
+      "icon": "code",
+      "tone": "accent",
+      "title": "Production Engineering",
+      "description": "Build multi-tenant SaaS, Dual-PWA storefronts, and internal ops tools with Next.js 15, React 19, TypeScript, Supabase (PostgreSQL RLS), Firebase, and hardened security."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "socialcrm",
+      "title": "SocialCRM",
+      "subtitle": "Multi-Tenant Social Commerce CRM SaaS",
+      "category": "saas",
+      "categoryLabel": "SaaS & E-Commerce",
+      "badge": "Live SaaS · Multi-Tenant",
+      "liveUrl": "https://social-commerce-crm-next.vercel.app",
+      "repoUrl": null,
+      "repoLabel": "Private Repo",
+      "demoKey": null,
+      "summary": "Multi-tenant CRM SaaS for Egypt & GCC social commerce teams unifying WhatsApp Business, Facebook Messenger, and Instagram Business into one real-time inbox with Cash-on-Delivery (COD) order pipelines.",
+      "architectureNote": "Multi-tenant PostgreSQL Row-Level Security (RLS), AES-256-GCM credential encryption at rest, webhook signature verification, and SSRF-protected URL product importer achieving an A rating on SecurityHeaders.",
+      "stack": [
+        "Next.js App Router",
+        "TypeScript",
+        "Supabase (PostgreSQL + RLS)",
+        "AES-256-GCM",
+        "Meta Graph APIs",
+        "@dnd-kit",
+        "Web Push PWA",
+        "Vercel"
+      ],
+      "highlights": [
+        "Realtime unified inbox with conversation claiming and locking that auto-pauses AI replies on human takeover.",
+        "Snooze/follow-up loop, shift handover workflow, keyboard shortcuts, and an in-chat COD order drawer.",
+        "@dnd-kit Kanban pipeline and moderator analytics tracking FRT, conversion, and COD delivery rate.",
+        "AES-256-GCM encryption at rest, SSRF-protected URL product importer, and WhatsApp Embedded Signup v4 with Facebook Login for Business.",
+        "Webhook signature hardening and strict HTTP security headers rated A on SecurityHeaders."
+      ],
+      "cvBullet": "Unified WhatsApp Business, Facebook Messenger, and Instagram Business into a real-time multi-tenant inbox with conversation locking (auto-pausing AI on human takeover), snooze/follow-up loops, shift handover, in-chat COD order drawer, @dnd-kit Kanban pipeline, and moderator analytics (FRT, conversion, COD delivery rate). Hardened with PostgreSQL RLS, AES-256-GCM encryption at rest, SSRF-protected product import, WhatsApp Embedded Signup v4, webhook signature verification, and A-rated security headers.",
+      "screenshots": [
+        {
+          "file": "cover.webp",
+          "label": "Landing & Hero",
+          "caption": "Desktop landing view (1440×900) presenting the unified inbox and COD pipeline value proposition.",
+          "aspect": "desktop"
+        },
+        {
+          "file": "screen-1.webp",
+          "label": "Features Scroll",
+          "caption": "Mid-page product architecture covering multi-channel messaging, automation, and analytics.",
+          "aspect": "desktop"
+        },
+        {
+          "file": "screen-2.webp",
+          "label": "Mobile View",
+          "caption": "Responsive mobile layout (390×844) optimized for on-the-go commerce operators.",
+          "aspect": "mobile"
+        }
+      ]
+    },
+    {
+      "slug": "calibro-coffee",
+      "title": "Calibro — Calibrated Coffee",
+      "subtitle": "Dual-PWA Store & Roastery Operations Console",
+      "category": "saas",
+      "categoryLabel": "SaaS & E-Commerce",
+      "badge": "Live Dual-PWA · D2C & B2B",
+      "liveUrl": "https://calibro-coffee.vercel.app",
+      "repoUrl": null,
+      "repoLabel": "Private Repo",
+      "demoKey": null,
+      "summary": "Custom full-stack specialty coffee storefront and roastery operations console built as two installable PWAs from one codebase for Egyptian home baristas (B2C) and cafés/offices (B2B).",
+      "architectureNote": "Single Next.js 15 codebase powering Calibro Coffee (B2C/B2B storefront) and Calibro Admin (roastery ERP), audited with a 20-point pre-production checklist and SQL column-level grants locking COGS/profit columns.",
+      "stack": [
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "Supabase",
+        "Framer Motion + Lenis",
+        "Zod",
+        "PDF Invoices",
+        "xlsx Export",
+        "Bilingual AR/EN"
+      ],
+      "highlights": [
+        "Dual-PWA architecture: Calibro Coffee storefront plus Calibro Admin console with barcode scanner, inventory, and wholesale lead management.",
+        "COGS and net-profit tracking, PDF invoices/packing slips, Excel (xlsx) export, and WhatsApp order notifications.",
+        "Quick-Add grind and Turkish coffee variant sheet with full bilingual Arabic/English (RTL/LTR) support.",
+        "Completed a 20-point pre-production security audit with SQL column-level grants locking total_cost and net_profit.",
+        "Zod schema validation, Google OAuth authentication, and same-origin API route guards."
+      ],
+      "cvBullet": "Built two installable PWAs from a single Next.js 15 codebase: a bilingual (AR/EN) specialty coffee storefront with Quick-Add grind/Turkish coffee variant sheets, and an Admin console with barcode scanner, COGS/net-profit tracking, inventory, wholesale leads, PDF invoices/packing slips, Excel (xlsx) exports, and WhatsApp notifications. Hardened via a 20-point security audit with SQL column-level grants locking total_cost/net_profit, Zod validation, Google OAuth, and same-origin API guards.",
+      "screenshots": [
+        {
+          "file": "cover.webp",
+          "label": "Storefront Hero",
+          "caption": "Desktop storefront landing (1440×900) for Egyptian home baristas and B2B cafés.",
+          "aspect": "desktop"
+        },
+        {
+          "file": "screen-1.webp",
+          "label": "Catalog Scroll",
+          "caption": "Product catalog and variant browsing section supporting D2C and wholesale orders.",
+          "aspect": "desktop"
+        },
+        {
+          "file": "screen-2.webp",
+          "label": "Mobile Storefront",
+          "caption": "Mobile PWA layout (390×844) with touch-friendly quick-add controls.",
+          "aspect": "mobile"
+        }
+      ]
+    },
+    {
+      "slug": "veltrix-store",
+      "title": "Veltrix Store",
+      "subtitle": "Tech & Phone Accessories E-Commerce",
+      "category": "saas",
+      "categoryLabel": "SaaS & E-Commerce",
+      "badge": "Live Store · A+ Security",
+      "liveUrl": "https://veltrix-store.web.app",
+      "repoUrl": "https://github.com/Mosad09/phone-accessories",
+      "repoLabel": "GitHub Repo",
+      "demoKey": null,
+      "summary": "Bilingual (AR/EN) e-commerce storefront and admin panel for phone accessories powered by Firebase and Cloudinary with real-time order status updates and hardened security.",
+      "architectureNote": "Cloud Firestore security rules with schema validators, sanitized Cloudinary upload pipeline (SVG blocked, file size and batch caps), React.lazy code splitting, and enforced CSP earning an A+ grade on SecurityHeaders.",
+      "stack": [
+        "React",
+        "Vite",
+        "Firebase Hosting",
+        "Cloud Firestore",
+        "Firestore Rules",
+        "Cloudinary",
+        "Bootstrap 5"
+      ],
+      "highlights": [
+        "Instant search, category and EGP price-range filters, promo codes, guest checkout, wishlist, reviews, and CMS settings.",
+        "Real-time order status Live Toast notifications synced directly from Cloud Firestore listeners.",
+        "Hardened firestore.rules with strict field validators and sanitized Cloudinary uploads (SVG blocked, size/batch caps).",
+        "React.lazy code splitting, structured SEO/JSON-LD metadata, and enforced CSP achieving A+ on SecurityHeaders."
+      ],
+      "cvBullet": "Shipped a bilingual (AR/EN) storefront and admin panel with instant search, category/EGP price-range filters, promo codes, guest checkout, wishlist, reviews, CMS settings, and real-time order status Live Toast updates. Hardened with validator-backed firestore.rules, sanitized Cloudinary uploads (SVG blocked, size/batch caps), React.lazy splitting, SEO/JSON-LD, and enforced CSP earning A+ on SecurityHeaders.",
+      "screenshots": [
+        {
+          "file": "cover.webp",
+          "label": "Store Hero",
+          "caption": "Desktop storefront (1440×900) for Veltrix Store tech and phone accessories.",
+          "aspect": "desktop"
+        },
+        {
+          "file": "screen-1.webp",
+          "label": "Catalog & Filters",
+          "caption": "Product grid with category filters, pricing, and quick cart actions.",
+          "aspect": "desktop"
+        },
+        {
+          "file": "screen-2.webp",
+          "label": "Mobile Storefront",
+          "caption": "Mobile storefront layout (390×844) with bilingual AR/EN support.",
+          "aspect": "mobile"
+        }
+      ]
+    },
+    {
+      "slug": "meti-qc-production",
+      "title": "METI QC Production Dashboard",
+      "subtitle": "Multi-Shift Quality Control & Assessment Platform",
+      "category": "enterprise",
+      "categoryLabel": "Enterprise Ops & QA",
+      "badge": "Enterprise Internal Tool · NDA",
+      "liveUrl": null,
+      "repoUrl": null,
+      "repoLabel": "Private / NDA",
+      "demoKey": "qc",
+      "summary": "Full-stack multi-shift (M / N / ON) Quality Control and Production Assessment platform automating daily Passed/Failed labeler KPIs, team directories, and audit accountability.",
+      "architectureNote": "Anonymized in-portfolio interactive demo only — no company data or private repository exposed. Built on Supabase PostgreSQL with RLS, server-enforced handle_new_user() invite-link locks, and SQL RPC audit rollback.",
+      "stack": [
+        "HTML5 / CSS3 / JavaScript",
+        "Supabase (PostgreSQL, Auth, RLS, SQL RPC)",
+        "RBAC",
+        "Vercel CI/CD"
+      ],
+      "highlights": [
+        "Multi-shift (M / N / ON) overview tracking Passed/Failed labeler targets, QC averages, and live search across shifts.",
+        "Four-tier RBAC (Admin / SSV / SV / QC) enforced server-side via PostgreSQL handle_new_user() invite-link lock and RLS policies.",
+        "Immutable audit log recording actor, shift, delta, and reason with working one-click Restore rollback via SQL RPC.",
+        "Explorable inside the portfolio via an anonymized sandbox (demo / 1234 or 1-click entry)."
+      ],
+      "cvBullet": "Engineered a multi-shift (M/N/ON) Quality Control and Production Assessment platform automating daily Passed/Failed labeler KPIs, team directories, and shift accountability. Enforced 4-tier RBAC (Admin/SSV/SV/QC) via PostgreSQL RLS and a handle_new_user() invite-link lock, paired with an audit log supporting one-click Restore rollbacks via SQL RPC. Deployed via Vercel CI/CD (private internal tool under NDA).",
+      "screenshots": [
+        {
+          "file": "cover.webp",
+          "label": "Overview & Shifts",
+          "caption": "Anonymized sandbox showing multi-shift (M / N / ON) KPI cards and live QC specialist table.",
+          "aspect": "desktop"
+        },
+        {
+          "file": "screen-1.webp",
+          "label": "RBAC & Audit Log",
+          "caption": "Anonymized sandbox demonstrating audit history entries with one-click Restore rollback.",
+          "aspect": "desktop"
+        },
+        {
+          "file": "screen-2.webp",
+          "label": "Mobile View",
+          "caption": "Responsive mobile view (390×844) of the anonymized QC dashboard sandbox.",
+          "aspect": "mobile"
+        }
+      ]
+    },
+    {
+      "slug": "meti-lidar-qa",
+      "title": "METI LiDAR Quality Dashboard & KPI Engine",
+      "subtitle": "Self-Service LiDAR QA Portal & Automated Reporting",
+      "category": "enterprise",
+      "categoryLabel": "Enterprise Ops & QA",
+      "badge": "Enterprise Internal Tool · NDA",
+      "liveUrl": null,
+      "repoUrl": null,
+      "repoLabel": "Private / NDA",
+      "demoKey": "lidar",
+      "summary": "Self-service LiDAR quality analytics portal powered by a Google Apps Script REST API, paired with a schema-resilient KPI reporting engine replacing 1,000+ volatile spreadsheet formulas.",
+      "architectureNote": "Anonymized in-portfolio interactive demo only — no company data or private repository exposed. Google Apps Script REST API fronts structured Google Sheets logs to return per-annotator accuracy rollups without formula lag.",
+      "stack": [
+        "HTML5 / CSS3 / Vanilla JS",
+        "Google Apps Script REST API",
+        "Google Sheets",
+        "Glassmorphism UI"
+      ],
+      "highlights": [
+        "Date-range filter pills (Yesterday, 7 Days, 14 Days, 30 Days, All Time) with live matched task counter.",
+        "Color-coded campaign accuracy averages across Artifacts, Attribute, and Total Accuracy.",
+        "Schema-resilient KPI reporting engine replacing 1,000+ volatile spreadsheet formulas with deterministic scripts.",
+        "Explorable inside the portfolio via an anonymized sandbox (demo@meti.ai / 1234 or 1-click entry)."
+      ],
+      "cvBullet": "Built a self-service LiDAR quality analytics portal served by a Google Apps Script REST API with date-range filters (Yesterday to All Time), live task counters, and color-coded campaign averages (Artifacts, Attribute, Total Accuracy). Paired with a schema-resilient KPI reporting engine replacing 1,000+ volatile spreadsheet formulas (private internal tool under NDA).",
+      "screenshots": [
+        {
+          "file": "cover.webp",
+          "label": "Analytics Portal",
+          "caption": "Anonymized LiDAR QA sandbox displaying campaign averages and color-coded accuracy scores.",
+          "aspect": "desktop"
+        },
+        {
+          "file": "screen-1.webp",
+          "label": "Date Filter View",
+          "caption": "Anonymized 14-day filter state updating task counts and recent task history cards.",
+          "aspect": "desktop"
+        },
+        {
+          "file": "screen-2.webp",
+          "label": "Mobile View",
+          "caption": "Responsive mobile layout (390×844) of the anonymized LiDAR QA sandbox.",
+          "aspect": "mobile"
+        }
+      ]
+    }
+  ],
+  "experience": {
+    "company": "Micro Engineering Tech Inc.",
+    "location": "Cairo, Egypt",
+    "mode": "Full-time · On-site",
+    "roles": [
+      {
+        "title": "Project Lead",
+        "period": "Feb 2026 – Present",
+        "group": "leadership",
+        "groupLabel": "Leadership",
+        "current": true,
+        "highlights": [
+          "Lead end-to-end project execution across multiple data operations workflows, meeting delivery targets and client SLAs.",
+          "Serve as primary client liaison for performance reporting, escalations, and pilot rollouts.",
+          "Direct Shift Supervisors, Floor Supervisors, QC Specialists, and annotators across multi-shift production schedules.",
+          "Partner with Operations, WLA, and Quality teams to optimize queue prioritization and capacity planning."
+        ]
+      },
+      {
+        "title": "Shift Supervisor",
+        "period": "Jun 2025 – Feb 2026",
+        "group": "leadership",
+        "groupLabel": "Leadership",
+        "current": false,
+        "highlights": [
+          "Directed night shift operations and maintained throughput and accuracy targets across queues.",
+          "Coached Floor Supervisors and QC Specialists on quality benchmarks and shift productivity.",
+          "Presented weekly client (Cruise) performance reviews covering productive hours, SPL, quality scores, and delivery rates.",
+          "Acted as direct client liaison for experimental queues and annotation tool updates."
+        ]
+      },
+      {
+        "title": "Floor Supervisor",
+        "period": "Jan 2025 – Jun 2025",
+        "group": "leadership",
+        "groupLabel": "Leadership",
+        "current": false,
+        "highlights": [
+          "Supervised daily floor operations and priority queue assignments across annotation teams.",
+          "Partnered with WLA to balance queue capacity against staffing and delivery deadlines.",
+          "Tracked individual and team KPIs (active time, SPL, output), coached labelers via QC delay reports, and verified daily attendance."
+        ]
+      },
+      {
+        "title": "Quality Training and Dashboard (QTD) Team Member",
+        "period": "Jun 2024 – Jun 2025",
+        "group": "quality",
+        "groupLabel": "Quality & Data Ops",
+        "current": false,
+        "highlights": [
+          "Built automated Excel and Google Sheets performance dashboards for shift and quality reporting.",
+          "Conducted Root Cause Analysis (RCA) and queue error analysis to diagnose quality drops and deliver targeted training."
+        ]
+      },
+      {
+        "title": "Quality Control Specialist",
+        "period": "Dec 2023 – Jun 2024",
+        "group": "quality",
+        "groupLabel": "Quality & Data Ops",
+        "current": false,
+        "highlights": [
+          "Audited labeling teams to enforce client SLA accuracy standards across active queues.",
+          "Onboarded and trained new hires on annotation guidelines and edge-case handling."
+        ]
+      },
+      {
+        "title": "Data Entry & Data Annotation Specialist",
+        "period": "May 2023 – Dec 2023",
+        "group": "quality",
+        "groupLabel": "Quality & Data Ops",
+        "current": false,
+        "highlights": [
+          "Executed 3D modeling, LiDAR/sensor data annotation, and structured data entry meeting daily throughput and SLA deadlines."
+        ]
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Benha University",
+      "location": "Benha, Egypt",
+      "degree": "Bachelor of Arts (BA) in English Language and Literature (Undergraduate — Year 3)",
+      "period": "Sep 2023 – Present",
+      "status": "Currently Enrolled — 3rd Year Undergraduate Student",
+      "detail": "Undergraduate program in English language, communication, and literature alongside full-time operations leadership."
+    },
+    {
+      "institution": "Benha University",
+      "location": "Benha, Egypt",
+      "degree": "Computer and Information Sciences and Support Services",
+      "period": "Sep 2020 – Sep 2023",
+      "status": "Completed 3 Years of Study",
+      "detail": "Coursework: Data Structures, C++, Statistics & Probability."
+    }
+  ],
+  "skillPillars": [
+    {
+      "id": "frontend",
+      "title": "Full-Stack & Modern Frontend",
+      "icon": "layout",
+      "skills": [
+        "Next.js 15 (App Router)",
+        "React 19",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "Vite",
+        "Tailwind CSS",
+        "Bootstrap 5",
+        "HTML5 & CSS3",
+        "Framer Motion & Lenis",
+        "@dnd-kit (Drag & Drop)",
+        "Dual-PWA & Service Workers",
+        "Web Push Notifications",
+        "Bilingual RTL/LTR (AR/EN) UI",
+        "Responsive Mobile-First Design",
+        "C++ & Data Structures"
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend, Databases & Cloud",
+      "icon": "database",
+      "skills": [
+        "Supabase (PostgreSQL, Auth, Realtime, Storage)",
+        "SQL RPC Functions & Triggers",
+        "Firebase (Hosting & Cloud Firestore)",
+        "Next.js API Route Handlers",
+        "Google Apps Script (REST APIs & Automation)",
+        "Cloudinary Media Pipelines",
+        "Meta Graph APIs (WhatsApp, Messenger, Instagram)",
+        "Webhooks",
+        "PDF & Excel (xlsx) Generation",
+        "Git & GitHub",
+        "Vercel CI/CD"
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Application Security & Auth",
+      "icon": "shield",
+      "skills": [
+        "Authentication & OAuth 2.0 (Google / Meta)",
+        "Session & JWT Auth Flows",
+        "Role-Based Access Control (RBAC)",
+        "PostgreSQL Row-Level Security (RLS) & Column Grants",
+        "Firebase Security Rules (firestore.rules)",
+        "AES-256-GCM Encryption at Rest",
+        "Content Security Policy (CSP) & A+ Security Headers",
+        "SSRF Protection",
+        "Webhook Signature Verification",
+        "Zod Input Validation",
+        "Same-Origin API Guards",
+        "Pre-Production Security Auditing"
+      ]
+    },
+    {
+      "id": "ops",
+      "title": "Project Leadership, Data Ops & QA",
+      "icon": "compass",
+      "skills": [
+        "End-to-End Project Leadership",
+        "Multi-Shift Operations (M/N/ON)",
+        "SLA & KPI Governance (SPL, Throughput, FRT)",
+        "Root Cause Analysis (RCA)",
+        "Quality Assurance & QC",
+        "WLA Queue Allocation",
+        "3D & LiDAR/Sensor Annotation",
+        "Client & Stakeholder Communication",
+        "Executive Dashboards (Excel / Google Sheets)",
+        "Workforce Training & Onboarding"
+      ]
+    }
+  ],
+  "demoData": {
+    "qc": {
+      "title": "METI QC Production Dashboard",
+      "subtitle": "Multi-Shift Operations · RBAC · Audit Log Rollback (Anonymized Sandbox)",
+      "user": "demo",
+      "pass": "1234",
+      "roleLabel": "Admin · Full Shift Access",
+      "rows": [
+        { "id": 1, "name": "QC Lead — Alpha", "shift": "M", "passed": 28, "failed": 2, "target": 30, "rate": 93.33 },
+        { "id": 2, "name": "QC Specialist — Beta", "shift": "N", "passed": 29, "failed": 1, "target": 28, "rate": 96.67 },
+        { "id": 3, "name": "QC Specialist — Gamma", "shift": "N", "passed": 22, "failed": 6, "target": 28, "rate": 78.57 },
+        { "id": 4, "name": "QC Lead — Delta", "shift": "ON", "passed": 37, "failed": 3, "target": 40, "rate": 92.5 },
+        { "id": 5, "name": "QC Specialist — Epsilon", "shift": "M", "passed": 25, "failed": 3, "target": 28, "rate": 89.29 }
+      ],
+      "users": [
+        { "id": "u1", "name": "Ops Lead — Admin", "role": "Admin", "shift": "ALL", "scope": "Full Shift + Audit Rollback" },
+        { "id": "u2", "name": "Shift Supervisor A", "role": "SV", "shift": "N", "scope": "Own Shift (Overview + Passed + Failed)" },
+        { "id": "u3", "name": "Senior SV B", "role": "SSV", "shift": "M", "scope": "Overview + Passed Only" },
+        { "id": "u4", "name": "QC Reviewer C", "role": "QC", "shift": "ON", "scope": "Own Queue (Locked by RLS)" }
+      ],
+      "audit": [
+        { "id": "a1", "shift": "N", "target": "QC Specialist — Gamma", "actor": "SV · 07:55 PM", "action": "DELETED LABELER", "kind": "delete", "delta": "Target: 30 → 28", "reason": "Shift reassignment", "restored": false },
+        { "id": "a2", "shift": "N", "target": "QC Specialist — Gamma", "actor": "Auto-Sync · 07:55 PM", "action": "EDITED QC", "kind": "edit", "delta": "73.3% → 78.6%", "reason": "Score correction", "restored": false },
+        { "id": "a3", "shift": "M", "target": "QC Lead — Alpha", "actor": "Admin · 02:18 PM", "action": "RESTORED", "kind": "restore", "delta": "90.0% → 93.3%", "reason": "Duplicate edit reverted", "restored": true }
+      ]
+    },
+    "lidar": {
+      "title": "METI LiDAR Quality Dashboard",
+      "subtitle": "Self-Service Annotator Accuracy & Campaign Analytics (Anonymized Sandbox)",
+      "user": "demo@meti.ai",
+      "pass": "1234",
+      "roleLabel": "Annotator · LiDAR QA Portal",
+      "tasks": [
+        { "id": "LDR-98412", "campaign": "SC3 Full Scene Lanes 3D", "daysAgo": 1, "date": "Yesterday", "artifacts": 99.4, "attribute": 98.8, "total": 99.1 },
+        { "id": "LDR-98390", "campaign": "SC3 Full Scene Lanes 3D", "daysAgo": 3, "date": "3 days ago", "artifacts": 99.6, "attribute": 99.2, "total": 99.4 },
+        { "id": "LDR-97810", "campaign": "Highway Cuboids 200F", "daysAgo": 6, "date": "6 days ago", "artifacts": 95.5, "attribute": 94.0, "total": 94.8 },
+        { "id": "LDR-97104", "campaign": "Highway Cuboids 200F", "daysAgo": 12, "date": "12 days ago", "artifacts": 99.1, "attribute": 99.0, "total": 99.1 },
+        { "id": "LDR-96221", "campaign": "Urban Pedestrians 100F", "daysAgo": 21, "date": "21 days ago", "artifacts": 88.5, "attribute": 91.0, "total": 89.8 },
+        { "id": "LDR-95008", "campaign": "Urban Pedestrians 100F", "daysAgo": 40, "date": "40 days ago", "artifacts": 99.2, "attribute": 99.5, "total": 99.4 }
+      ]
+    }
+  }
+}
