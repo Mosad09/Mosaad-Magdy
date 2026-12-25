@@ -22,7 +22,7 @@ const LIVE_TARGETS = [
   },
   {
     slug: 'calibro-coffee',
-    url: 'https://calibro-coffee.vercel.app',
+    url: 'https://calibrocoffee.com',
     scrollRatio: 0.45,
   },
   {
